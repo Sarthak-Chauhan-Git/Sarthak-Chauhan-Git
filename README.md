@@ -1,33 +1,35 @@
-# 👋 Hello, World!
-I'm Sarthak Chauhan, currently pursuing a MCA with specialization in AI/ML at UPES, Dehradun, India.
+# Hi, I'm Sarthak Chauhan
 
-I’ve actively participated in coding competitions and developer programs — I absolutely love solving problems and building things with code. I'm especially passionate about how technology shapes the world, and I’m constantly exploring new tools and ideas in the AI/ML space.
+I'm pursuing an MCA in Artificial Intelligence and Machine Learning at UPES, Dehradun. I enjoy finding practical problems where data and software can make a difference, and building the systems needed to solve them.
 
-# 🧠 What I Work With
-Languages & Scripting: <br>
-Java • JavaScript • Python • TypeScript • HTML5 • CSS3 • Bash • PowerShell
+My focus is on applied machine learning, with a growing interest in the engineering behind reliable ML systems: data pipelines, evaluation, APIs and deployment.
 
-Frameworks & Libraries: <br>
-React • React Native • Express.js • Node.js • Nodemon • OpenCV • OpenGL • 
-TensorFlow • Keras • PyTorch • scikit-learn • mlflow • Pandas • NumPy • Matplotlib • Plotly • SciPy
+[LinkedIn](https://www.linkedin.com/in/sarthak-chauhan-ai/) · [ORCID](https://orcid.org/0009-0007-9703-6307)
 
-Databases & Backend: <br>
-MongoDB • MySQL • PostgreSQL
+## What I'm building
 
-Cloud & DevOps: <br>
-Azure • AWS • Google Cloud • Render • Git • GitHub • Windows Terminal • Postman • Power BI
+| Project | What I'm working on |
+| --- | --- |
+| **[Dastak (10तक)](https://github.com/Sarthak-Chauhan-Git/Dastak)** | Delivery risk prediction for e-commerce operations. I'm exploring SQL feature engineering, chronological evaluation and how to prioritize orders for review. In development. |
+| **[DrainRank](https://github.com/Sarthak-Chauhan-Git/DrainRank)** | A civic-tech prototype developed for Sustainathon 2.0, connecting citizen reports, field teams and a municipal dashboard. My main focus was the municipal web application. |
+| **[newsIQ](https://github.com/Sarthak-Chauhan-Git/Applied_Machine_Learning_MiniProject)** | An eight-category news classification experiment using classical NLP and a Streamlit interface. I'm interested in improving its evaluation on genuinely unseen articles. |
 
-Other Tools & Platforms: <br>
-Raspberry Pi • Zigbee
+## Research and experiments
 
-# 🎭 A Bit More About Me
-When I’m not coding, you’ll probably find me sipping cold coffee or diving into movies and scify stuff.
+- [ECG signal visualization and arrhythmia classification](https://github.com/Sarthak-Chauhan-Git/ECG_Data-Visualisation-classification-model) — exploratory signal analysis and machine learning. Evaluation methodology needs further validation.
+- [Drug-induced cardiotoxicity classification](https://github.com/Sarthak-Chauhan-Git/Drug-induced-cardiotoxicity-classification-model) — an ML research experiment in computational drug safety.
+- [House price prediction](https://github.com/Sarthak-Chauhan-Git/House_Price_Prediction) — a modular regression pipeline with a Streamlit application.
+- [Programmer's Dungeon](https://github.com/Sarthak-Chauhan-Git/Gamified-python-crash-course) — a small experiment in making Python education more engaging.
 
-## 📫 Connect with me on LinkedIn
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-chauhan-ai/) 
+## Tools I work with
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| Machine learning & data | Python, NumPy, pandas, scikit-learn, OpenCV, Matplotlib |
+| Databases | SQL, PostgreSQL, MySQL, MongoDB |
+| Application development | Java, TypeScript, React, Node.js, Streamlit |
+| Development workflow | Git, GitHub, Jupyter, VS Code |
 
+Currently building deeper skills in PyTorch, model evaluation, MLOps and deployment.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm using this GitHub to document the things I build, the decisions behind them and what I learn along the way. Outside of code, I'm usually watching a sci-fi film or looking for a good cold coffee.
